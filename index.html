@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Matriz Canvas</title>
+    <style>
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(3, 200px);
+            gap: 10px;
+            width: 450px;
+            margin: auto;
+        }
+
+        canvas {
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body onload="drawAll()">
+
+    <div class="grid">
+        <canvas id="c1" width="200" height="200"></canvas>
+        <canvas id="c2" width="200" height="200"></canvas>
+        <canvas id="c3" width="200" height="200"></canvas>
+        <canvas id="c4" width="200" height="200"></canvas>
+        <canvas id="c5" width="200" height="200"></canvas>
+        <canvas id="c6" width="200" height="200"></canvas>
+        <canvas id="c7" width="200" height="200"></canvas>
+        <canvas id="c8" width="200" height="200"></canvas>
+        <canvas id="c9" width="200" height="200"></canvas>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
